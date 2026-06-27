@@ -1,0 +1,70 @@
+#mentor-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+
+    padding: 12px 20px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #2563eb;
+    color: white;
+
+    font-weight: bold;
+    cursor: pointer;
+
+    z-index: 999999;
+}
+
+#mentor-panel {
+
+    position: fixed;
+
+    right: 20px;
+    bottom: 80px;
+
+    width: 320px;
+    height: 250px;
+
+    background: white;
+
+    border-radius: 12px;
+
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+
+    z-index: 999999;
+
+    display: none;
+
+    overflow: hidden;
+}
+
+#mentor-header {
+    padding: 15px;
+
+    background: #2563eb;
+    color: white;
+
+    font-weight: bold;
+}
+
+#mentor-content {
+    padding: 15px;
+}
+
+#hint-btn {
+
+    margin: 15px;
+
+    padding: 10px 15px;
+
+    border: none;
+
+    background: #2563eb;
+    color: white;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+}
